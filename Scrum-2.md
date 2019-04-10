@@ -4,5 +4,7 @@ Stand up Meeting: Today at the stand up meeting we wrote our goals on the board 
 
 Completing a User Story: The user story that we are completing today is "As an impatient teenager I need a navigation bar at the top of the screen to make it easy for me." We are going to fulfill this user story by going onto W3Schools.com and getting some code from them to add a navigation bar.
 
+Develop the code of the website: We added additional features from W3Schools that Mr. Hoel did not tell us about. Some of these include:
+
 
 
