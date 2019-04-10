@@ -6,4 +6,8 @@ As a 16 year old I need to be able to express my emotions with pictures as well 
 
 As a 15 year old streamer I need to be able to post my stream clips on social media.
 
+As an impatient teenager
+
+
+
 ![](https://mail.google.com/mail/u/0/#inbox/KtbxLxGgJnchHfGDZNNFmMKQKQkKtpRDnB?projector=1)
