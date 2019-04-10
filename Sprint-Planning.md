@@ -6,8 +6,8 @@ As a 16 year old I need to be able to express my emotions with pictures as well 
 
 As a 15 year old streamer I need to be able to post my stream clips on social media.
 
-As an impatient teenager
+As an impatient teenager I need a navigation bar at the top of the screen to make it easy for me.
 
+As a teenage gamer I need to be able to have a profile picture to express myself.
 
-
-![](https://mail.google.com/mail/u/0/#inbox/KtbxLxGgJnchHfGDZNNFmMKQKQkKtpRDnB?projector=1)
+As a teenager with low attention span I need bright, appealing colours.
