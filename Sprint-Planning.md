@@ -10,4 +10,4 @@ As an impatient teenager I need a navigation bar at the top of the screen to mak
 
 As a teenage gamer I need to be able to have a profile picture to express myself.
 
-As a teenager with low attention span I need bright, appealing colours.
+As a teenager with low attention span I need things on the page that pop out to keep me interested.
