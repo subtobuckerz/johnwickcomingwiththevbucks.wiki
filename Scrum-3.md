@@ -4,4 +4,5 @@ Stand up Meeting: Today at the stand up meeting Drake was not here so it was jus
 
 User story: Today I eliminated the user story "As a 16 year old I need to be able to express my emotions with pictures as well as text on social media." We added the base 64 code a few classes ago, so people on the website could send pictures as well as text.
 
+Burn down Chart: I created a burndown chart for the third scrum. This showed how we eliminated another user story during this scrum.
 
