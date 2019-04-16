@@ -1,0 +1,1 @@
+Stand up Meeting: We talked about what we were going to accomplish today.
