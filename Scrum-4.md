@@ -2,4 +2,4 @@ Stand up Meeting: We talked about what we were going to accomplish today. Firstl
 
 Eliminating a user story: The user story that we are going to be eliminating is "As a 14 year old I need to have a slideshow with pictures about the website so I can learn more." We will be doing this by going on W3Schools.com and getting the code for a slideshow of pictures. This slideshow will be on a separate page from the home page, and will most likely contain pictures that are of the developers of the website, or just pictures that relate to the theme of the website.
 
-Burndown Chart:
+Burndown Chart: Today I will be making the burndown chart for today's scrum. After today we will have 4 out of the 6 user stories completed, so we only have 2 more left.
