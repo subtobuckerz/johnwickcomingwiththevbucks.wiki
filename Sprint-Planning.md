@@ -4,7 +4,7 @@ As a teenager I need to be able to chat with my friends in a comfortable environ
 
 As a 16 year old I need to be able to express my emotions with pictures as well as text on social media.
 
-As a 15 year old streamer I need to be able to post links to my stream clips on social media.
+As a 15 year old gamer I need to be able to get the links to epic clips on youtube.
 
 As an impatient teenager I need a navigation bar at the top of the screen to make it easy for me.
 
