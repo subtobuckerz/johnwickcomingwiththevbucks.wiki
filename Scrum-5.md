@@ -1,1 +1,1 @@
-fff
+Stand up Meeting: Drake was not here so I just wrote down the goals on the board.
