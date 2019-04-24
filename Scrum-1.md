@@ -8,4 +8,4 @@ Eliminate a User Story: Today we eliminated the user story, "As a teenager I nee
 
 Assigned responsibilities: We assigned specific responsibilities to each team member. Drake is the main coder, and Declan edits the user stories, writes progress for each scrum in the wiki, tests code, and makes the burn down charts.
 
-
+![IMG_1601](https://user-images.githubusercontent.com/45759406/56684308-79bf7580-669d-11e9-80a1-3537f9d82593.jpg)
