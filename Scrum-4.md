@@ -6,4 +6,6 @@ Eliminating a user story: The user story that we are going to be eliminating is 
 
 Burndown Chart: Today I will be making the burndown chart for today's scrum. After today we will have 4 out of the 6 user stories completed, so we only have 2 more left.
 
-Assigning further responsibilities: For the next 2 scrums we need to finish our website 
+Assigning further responsibilities: For the next 2 scrums we need to finish our website.
+
+![IMG_1631](https://user-images.githubusercontent.com/45759406/56685270-9361bc80-669f-11e9-9458-228d8a624c60.jpg)
