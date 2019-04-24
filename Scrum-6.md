@@ -1,0 +1,1 @@
+Stand up Meeting: Today in our stand up meeting we talked about the final touches that we were going to add. These include a weekly gamer goals table, finishing the presentation, and finishing the wiki.
