@@ -6,3 +6,4 @@ User story: Today I eliminated the user story "As a 16 year old I need to be abl
 
 Burn down Chart: I created a burndown chart for the third scrum. This showed how we eliminated another user story during this scrum.
 
+![IMG_1622](https://user-images.githubusercontent.com/45759406/56684974-d2dbd900-669e-11e9-8cd0-febc9fa2a575.jpg)
