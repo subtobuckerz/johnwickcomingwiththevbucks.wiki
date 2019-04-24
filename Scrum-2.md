@@ -6,5 +6,7 @@ Completing a User Story: The user story that we are completing today is "As an i
 
 Develop the code of the website: We added additional features from W3Schools that Mr. Hoel did not tell us about. Some of these include: Adding hover commands, so the font gets bigger and italicized when you hover over it for the "submit" button and for the "sign in" and "sign out" buttons. We also added different colours for the sign in and sign out buttons.
 
+![IMG_1611](https://user-images.githubusercontent.com/45759406/56684670-344f7800-669e-11e9-9c23-9d9149f14f20.jpeg)
+
 
 
