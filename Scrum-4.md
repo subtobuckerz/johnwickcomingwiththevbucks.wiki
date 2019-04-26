@@ -8,4 +8,4 @@ Burndown Chart: Today I will be making the burndown chart for today's scrum. Aft
 
 Assigning further responsibilities: For the next 2 scrums we need to finish our website.
 
-![IMG_1631](https://user-images.githubusercontent.com/45759406/56685484-12ef8b80-66a0-11e9-8557-dca9b7fa8f92.jpg)
+![IMG_1653](https://user-images.githubusercontent.com/45759406/56817772-33d8ed80-6814-11e9-81b7-63667f2f451f.jpg)
