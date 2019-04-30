@@ -4,7 +4,7 @@ As a gamer I need to be able to chat with other gamers in a comfortable environm
 
 As a 25 year old I need to be able to express my emotions with pictures as well as text on social media.
 
-As a 15 year old gamer I need to be able to get the links to epic clips on youtube.
+As an interactive gamer I need a contact page so I can chat with the developers of the website.
 
 As an impatient teenager I need a navigation bar so I can easily navigate the website.
 
