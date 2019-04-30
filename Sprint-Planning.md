@@ -1,13 +1,13 @@
 Sprint Backlog:
 
-As a teenager I need to be able to chat with my friends in a comfortable environment online.
+As a gamer I need to be able to chat with other gamers in a comfortable environment online.
 
-As a 16 year old I need to be able to express my emotions with pictures as well as text on social media.
+As a 25 year old I need to be able to express my emotions with pictures as well as text on social media.
 
 As a 15 year old gamer I need to be able to get the links to epic clips on youtube.
 
-As an impatient teenager I need a navigation bar at the top of the screen to make it easy for me.
+As an impatient teenager I need a navigation bar so I can easily navigate the website.
 
-As a 14 year old I need to have a slideshow with pictures about the website so I can learn more.
+As a competitive gamer I need to have a "to do list" to keep me occupied for the week.
 
-As a teenager with low attention span I need things on the page that pop out to keep me interested.
+As an anxious gamer I need a simple website design so I don't get overwhelmed.
